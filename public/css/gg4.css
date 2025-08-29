@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: black;
+    color: white;
+    font-family: 'Kanit', sans-serif;
+}
+
+header {
+    font-family: 'Poppins', sans-serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    background: black;
+    box-shadow: 0 0 25px palevioletred;
+}
+
+.logo {
+    font-size: 5rem;
+    color: white;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 80px palevioletred;
+}
+
+nav a {
+    font-size: 3rem;
+    color: white;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+    border-bottom: 3px solid white;
+    text-shadow: 0 0 80px palevioletred;
+}
+
+/* Education Section Styling */
+.education-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    padding: 10rem 9% 5rem;
+    gap: 4rem;
+}
+
+.education-item {
+    background-color: #1a1a1a;
+    border: 1px solid palevioletred;
+    border-radius: 1.5rem;
+    padding: 3rem;
+    text-align: center;
+    width: 35rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 0 20px rgba(219, 112, 147, 0.3);
+}
+
+.education-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 40px rgba(219, 112, 147, 0.7);
+}
+
+.education-item img {
+    width: 15rem;
+    height: 15rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 0.4rem solid palevioletred;
+    margin-bottom: 2rem;
+}
+
+.education-item h2 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.education-item p {
+    font-size: 1.6rem;
+    color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 995px) {
+    .education-section {
+        flex-direction: column;
+        padding-top: 12rem;
+    }
+}

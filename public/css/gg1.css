@@ -1,0 +1,78 @@
+/* สไตล์สำหรับ section หลักของหน้า Home */
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 12rem 9% 5rem;
+    gap: 8rem;
+    flex-wrap: wrap; /* Added for responsiveness */
+}
+
+.home .home-content h1 {
+    font-size: 6.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.home-content p {
+    font-size: 2.5rem; /* Adjusted for better fit */
+    margin-top: 1rem;
+}
+
+span {
+    color: palevioletred;
+}
+
+.home-content h3 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+/* --- EDITED THIS PART --- */
+.home-img img {
+    width: 35rem;  /* Set a fixed width */
+    height: 35rem; /* Set a fixed height to make it a perfect circle */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+    border-radius: 50%;
+    border: 0.5rem solid palevioletred;
+    box-shadow: 0 0 40px palevioletred; /* Enhanced glow effect */
+    cursor: pointer;
+    transition: 0.4s ease-in-out;
+}
+
+.home-img img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 60px palevioletred, 0 0 100px palevioletred;
+}
+/* --- END OF EDIT --- */
+
+.social-icons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 7rem;
+    height: 7rem;
+    background-color: transparent;
+    border: 0.2rem solid palevioletred;
+    font-size: 2.5rem;
+    border-radius: 50%;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: 0.3s ease;
+    color: white;
+}
+
+.social-icons a:hover {
+    color: black;
+    transform: scale(1.2) translateY(-5px);
+    background-color: white;
+    box-shadow: 0 0 25px palevioletred;
+}
+
+.typing-text {
+    font-size: 34px;
+    font-weight: 600;
+    min-width: 280px;
+}

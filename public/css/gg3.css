@@ -1,0 +1,62 @@
+/* สไตล์สำหรับ section หลักของหน้า Skills */
+.skills-section {
+    padding: 12rem 9% 5rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills-section .text {
+    font-size: 2rem;
+    text-align: center;
+    margin: 0 auto 4rem auto;
+    max-width: 80rem;
+    padding: 2rem;
+    line-height: 1.7;
+    font-family: 'Kanit', sans-serif;
+}
+
+.app-icons {
+    width: 100%;
+    max-width: 90rem;
+    margin: auto;
+}
+
+.app-icons h2 {
+    font-family: 'Poppins', sans-serif;
+    text-shadow: 0 0 30px palevioletred;
+    font-weight: 700;
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.progress-bar {
+    background: #333;
+    width: 100%;
+    height: 3rem;
+    border-radius: 2rem;
+    margin-bottom: 3rem;
+    overflow: hidden;
+    border: 1px solid #444;
+}
+
+.progress-bar div {
+    height: 100%;
+    border-radius: 2rem;
+    background: palevioletred;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 1.5rem;
+    box-shadow: 0 0 15px palevioletred;
+    position: relative;
+}
+
+.progress-bar div span {
+    color: white;
+    font-size: 1.6rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+}
